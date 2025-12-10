@@ -1,0 +1,233 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-size: 1rem;
+  /* font-weight: 400; */
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+} */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+} */
+
+.card {
+  margin-bottom: 1rem;
+}
+
+#app {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+  /* padding: 2rem; */
+  /* text-align: center; */
+}
+
+.main > section{
+  margin-bottom: 3rem;
+}
+.main > section:first-child{
+  margin: 1rem 0;
+  padding-bottom: 1rem ;
+}
+
+.full-height {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: white;
+  border-top: 1px solid #e9ecef;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.hero-logo {
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #f8f9fa;
+  border: 2px solid #007bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.hero-logo-half-right {
+  border-radius: 0 50% 50% 0;
+  border-left: none;
+}
+
+.hero-logo-lg{
+  width: 250px;
+  height: 250px;
+}
+
+.hero-logo-rainbow {
+  border-radius: 50%;
+  background-color: #f8f9fa;
+  border: 4px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              conic-gradient(from 0deg, #ff0000, #ff8000, #ffff00, #00ff00, #0080ff, #8000ff, #ff0000) border-box;
+}
+
+.connection-lines {
+  position: relative;
+  height: 60px;
+  margin: 20px 0;
+}
+
+.horizontal-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 1px dashed #6c757d;
+  transform: translateY(-50%);
+  width: 80%;
+  margin: 0 auto;
+}
+
+.vertical-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  border-left: 2px dashed #6c757d;
+  transform: translateX(-50%);
+}
+
+.diagonal-line {
+  position: absolute;
+  top: 0;
+  width: 6%;
+  height: 100%;
+  border-top: 2px dashed #6c757d;
+}
+
+.diagonal-line.left {
+  left: 48%;
+  transform: rotate(130deg);
+  transform-origin: left top;
+}
+
+.diagonal-line.right {
+  right: 48%;
+  transform: rotate(-130deg);
+  transform-origin: right top;
+}
+
+.architecture {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+.arrow-top {
+  font-size: 1.2rem;
+  position: absolute;
+  top: -.8rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #6c757d;
+}
+.arrow-style1{
+  font-size: 1.2rem;
+  color: #6c757d;
+
+}
+
+.background-lines {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: rgba(0, 0, 0, 0.1);
+  transform-origin: left center;
+}
+
+.line-1 { transform: translate(-50%, -50%) rotate(0deg); }
+.line-2 { transform: translate(-50%, -50%) rotate(30deg); }
+.line-3 { transform: translate(-50%, -50%) rotate(150deg); }
+.line-4 { transform: translate(-50%, -50%) rotate(180deg); }
+.line-5 { transform: translate(-50%, -50%) rotate(210deg); }
+.line-6 { transform: translate(-50%, -50%) rotate(330deg); }
+
+.icon-background {
+  position: relative;
+  display: inline-block;
+}
+
+.icon-line {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 100px;
+  height: 2px;
+  border-top: 2px dashed #ccc;
+  transform-origin: left center;
+}
