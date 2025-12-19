@@ -21,14 +21,17 @@
 				</li>
 				<li class="nav-item"><a href="#services" class="nav-link">微服務</a></li>
 				<li class="nav-item"><a href="#ginova" class="nav-link">Ginova</a></li>
+				<li class="nav-item"><a href="#what-do-we-do" class="nav-link">What do we do</a></li>
 				<li class="nav-item"><a href="#estella" class="nav-link">Estella</a></li>
 				<li class="nav-item"><a href="#architecture" class="nav-link">Architecture</a></li>
+				<li class="nav-item"><a href="#how" class="nav-link">HOW</a></li>
 				<li class="nav-item"><a href="#efficiency" class="nav-link">開發效率</a></li>
 				<li class="nav-item"><a href="#future" class="nav-link">未來期望</a></li>
 				</ul>
 			</header>
 		</div>
 	</section>
+
 	<section id="home" class="full-height border-0">
 		<div class="container text-center">
 			<div class="hero-logo mb-4">
@@ -39,62 +42,225 @@
 			<a class="btn btn-primary btn-lg" href="#services" role="button">Learn more</a>
 		</div>
 	</section>
-	<section id="services" class="full-height">
-		<div class="container">
-			<h2 class="text-center mb-4">Micro Services</h2>
-			<p class="text-center">目前已經建置的微服務如下</p>
-			<div class="row">
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-lock fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">Auth Service</h4>
-							<p class="mt-3">驗證使用者身份，與處理授權</p>
+
+	<!-- WHY -->
+	<section id="why" class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4"><span class="text-primary">WHY</span> Develop Estella?</h2>
+			<!-- <p class="lead mb-4">以往開發時，我們總是遇到相同套件重複開發的問題</p>
+			<p class="lead mb-4">以至於修改一個功能時，需要在多個專案中修改同一份檔案，曠日費時。</p>
+			<p class="lead mb-4">Estella Framework 的出現，正是為了解決這些問題，提升開發效率和專案管理的便利性。</p> -->
+		</div>
+	</section>
+
+	<section id="current" class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4"><span class="text-danger">以前的開發模式</span></h2>
+
+			<div class="mb-4">
+				<div class="row justify-content-center">
+					<div class="col-md-4">
+						<div class="card border-info mb-3">
+							<div class="card-body">
+								<i class="fas fa-project-diagram fa-3x mb-3 text-primary"></i>
+								<h5>部落格專案 A</h5>
+								<p>包含共用套件</p>
+								<p><span class="text-success">驗證、登入、資料庫連接</span> 部落格等功能</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card border-danger mb-3">
+							<div class="card-body">
+								<i class="fas fa-copy fa-3x mb-3 text-danger"></i>
+								<h5>重複開發</h5>
+								<p>相同套件在每個專案中重寫/複製</p>
+								<p>造成管理上的困難與複雜度</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card border-info mb-3">
+							<div class="card-body">
+								<i class="fas fa-project-diagram fa-3x mb-3 text-primary"></i>
+								<h5>商城專案 B</h5>
+								<p>包含共用套件</p>
+								<p><span class="text-success">驗證、登入、資料庫連接</span> 商城等功能</p>
+							</div>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-envelope fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">Mail Service</h4>
-							<p class="mt-3">發送電子郵件服務</p>
+			</div>
+
+			<div class="mt-4">
+				<div class="row">
+					<div class="offset-2 col-8">
+						<div class="alert alert-danger text-center shadow-lg">
+							<i class="fas fa-exclamation-triangle fa-4x mb-3 text-danger"></i>
+							<h3 class="text-danger">維護困難！</h3>
+							<p class="lead text-danger">10個專案要修改10個地方！！</p>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-file-pdf fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">PDF Service</h4>
-							<p class="mt-3">生成和處理PDF文件</p>
+			</div>
+			<!-- 
+			<p class="lead mb-4">在過去的開發過程中，每當啟動新專案時，我們總是從頭開始重複開發相同的套件和元件。</p>
+			<p class="lead mb-4">例如，驗證模組、資料庫連接、日誌記錄等功能，在每個專案中都被重新撰寫一遍。</p>
+			<p class="lead mb-4">當需要修改一個共用功能時，例如更新驗證邏輯，我們必須在多個專案中找到並修改同一份檔案，耗費大量時間且容易出錯。</p>
+			<p class="lead mb-4">這種模式不僅降低了開發效率，還增加了維護成本和風險。</p> -->
+
+			<!-- <p class="lead mb-4">Estella Framework 提供了一個統一的平台，讓開發者可以輕鬆地使用預建模組和微服務整合。</p>
+			<p class="lead mb-4">這不僅減少了重複開發的工作量，還提高了專案的可維護性和擴展性。</p>
+			<p class="lead mb-4">現在，開發者可以專注於創造價值，而不是重複造輪子。</p> -->
+
+			<!--
+			
+			<h2 class="mb-4">Introduction</h2>
+			<p class="lead mb-4">Estella Framework 是一個基於 Ginova 的高效能應用框架，專為構建模組化和可擴展的網頁應用程式而設計。</p>
+			<p class="lead mb-4">它提供了一套完整的工具和元件，幫助開發者快速構建和部署微服務應用程式。</p>
+			-->
+		</div>
+	</section>
+
+	<section class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4"><span class="text-primary">現在的開發模式</span></h2>
+
+			<div class="mb-4">
+				<div class="row">
+					<div class="col-8 offset-2">
+
+						<div class="card border-primary mb-3">
+							<div class="card-body">
+								<h5 class="card-title mb-4">Estella Framework + Ginova</h5>
+								<div class="row justify-content-center">
+									<div class="col-md-6">
+										<div class="card border-0 mb-3">
+											<div class="card-body">
+												<i class="fas fa-project-diagram fa-3x mb-3 text-primary"></i>
+												<h5>專案 A / B / C ...</h5>
+												<p>使用 Estella Framework 作為基礎</p>
+												<p>專注於業務邏輯開發</p>
+											</div>
+										</div>	
+									</div>
+									<div class="col-md-6">
+										<div class="card border-success mb-3">
+											<div class="card-body">
+												<i class="fas fa-gem fa-3x mb-3 text-success"></i>
+												<h5>Ginova</h5>
+												<p>包含共用套件與微服務整合</p>
+												<p><span class="text-success">登入、驗證、除錯、日誌記錄、檔案管理</span> 等功能</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-database fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">Database</h4>
-							<p class="mt-3">資料庫</p>
+			</div>
+			<div class="mt-4">
+				<div class="row">
+					<div class="offset-2 col-8">
+						<div class="alert alert-success text-center shadow-lg">
+							<i class="fas fa-check-circle fa-4x mb-3 text-success"></i>
+							<h3 class="text-success">維護簡單！</h3>
+							<p class="lead text-success">只需修改 Ginova 即可應用於所有專案</p>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-comments fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">RabbitMQ</h4>
-							<p class="mt-3">消息隊列服務</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- WHAT -->
+	<section id="what" class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4"><span class="text-primary">WHAT</span> Do We Do?</h2>
+			<!-- <p class="lead mb-4">Estella Framework 是一個基於 Ginova 的高效能應用框架，專為構建模組化和可擴展的網頁應用程式而設計。</p>
+			<p class="lead mb-4">它提供了一套完整的工具和元件，幫助開發者快速構建和部署微服務應用程式。</p> -->
+		</div>
+	</section>
+
+	<section id="what-do-we-do" class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4">包心粉圓</h2>
+			<p class="lead mb-4">提供統一的開發平台，每個專案裡都能包覆 Ginova 作為主要核心</p>
+			<div class="row align-items-start">
+				<div class="col-md-6">
+					<h4 class="mb-3">專案</h4>
+					<div class="d-flex flex-column">
+						<div class="card border-primary mb-3">
+							<div class="card-body">
+								<div class="row">
+									<div class="col-6 text-center">
+										<i class="fas fa-project-diagram fa-2x mb-2 text-primary"></i>
+										<h6>專案 A</h6>
+									</div>
+									<div class="col-6 text-center">
+										<div class="border border-primary p-2 rounded">
+											<i class="fas fa-gem fa-2x mb-2 text-primary"></i>
+											<div>Ginova</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card border-primary mb-3">
+							<div class="card-body">
+								<div class="row">
+									<div class="col-6 text-center">
+										<i class="fas fa-project-diagram fa-2x mb-2 text-primary"></i>
+										<h6>專案 B</h6>
+									</div>
+									<div class="col-6 text-center">
+										<div class="border border-primary p-2 rounded">
+											<i class="fas fa-gem fa-2x mb-2 text-primary"></i>
+											<div>Ginova</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card border-primary mb-3">
+							<div class="card-body">
+								<div class="row">
+									<div class="col-6 text-center">
+										<i class="fas fa-project-diagram fa-2x mb-2 text-primary"></i>
+										<h6>專案 C</h6>
+									</div>
+									<div class="col-6 text-center">
+										<div class="border border-primary p-2 rounded">
+											<i class="fas fa-gem fa-2x mb-2 text-primary"></i>
+											<div>Ginova</div>
+										</div>
+									</div>
+								</div>
+							</div>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-4 text-center">
-					<div class="card border-0">
-						<div class="card-body">
-							<i class="fas fa-star fa-3x mb-3 text-primary"></i>
-							<h4 class="mb-3">Others</h4>
-							<p class="mt-3">其他服務</p>
+				<div class="col-md-4 offset-md-2">
+					<h4 class="mb-3">微服務</h4>
+					<div class="d-flex flex-column">
+						<div class="card border-success mb-3">
+							<div class="card-body text-center">
+								<i class="fas fa-server fa-2x mb-2 text-success"></i>
+								<h6>Auth Service</h6>
+							</div>
+						</div>
+						<div class="card border-success mb-3">
+							<div class="card-body text-center">
+								<i class="fas fa-envelope fa-2x mb-2 text-success"></i>
+								<h6>Mail Service</h6>
+							</div>
+						</div>
+						<div class="card border-success">
+							<div class="card-body text-center">
+								<i class="fas fa-file-pdf fa-2x mb-2 text-success"></i>
+								<h6>PDF</h6>
+							</div>
 						</div>
 					</div>
 				</div>
@@ -165,7 +331,17 @@
 		</div>
 	</section>
 
-	<section id="ginova-detail" class="full-height">
+	<section class="full-height">
+		<div class="container">
+			<div class="text-center mb-4">
+				<h2 class="mb-4">預期</h2>
+				<div>預期減少 <span class="text-primary fs-1">80</span>% 的重複開發工作量</div>
+				<p class="lead text-success">提升開發效率與專案維護性</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="ginova-detail" class="full-height d-none">
 		<div class="container text-center">
 			<div class="row">
 				<div class="col-md-3">
@@ -309,7 +485,10 @@
 					<div class="architecture">
 						<div class="row w-100 text-center">
 							<div class="col-12">
-								<div class="border py-3">Client</div>
+								<div class="border py-3">
+									<span class="badge text-bg-secondary">Frontend</span>
+									<div>前端應用程式</div>
+								</div>
 							</div>
 							<div class="col-12">
 								<div class="row">
@@ -318,7 +497,10 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-down"></i>
 											</div>
-											<div class="">Request</div>
+											<div class="">
+												<span class="badge text-bg-warning">Request</span>
+												<div>接收請求</div>
+											</div>
 										</div>
 									</div>
 									<div class="col-6">
@@ -326,7 +508,10 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-up"></i>
 											</div>
-											<div class="">Response</div>
+											<div class="">
+												<span class="badge text-bg-warning">Response</span>
+												<div>回應請求</div>
+											</div>
 										</div>
 									</div>
 								</div>
@@ -338,13 +523,19 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-down"></i>
 											</div>
-											<div class="">Router</div>
+											<div class="">
+												<span class="badge text-bg-warning">Router</span>
+												<div>路由處理，導向正確的控制器</div>
+											</div>
 										</div>
 										<div class="border border-top-0 py-3 position-relative">
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-down"></i>
 											</div>
-											<div class="">Middleware</div>
+											<div class="">
+												<span class="badge text-bg-warning">Middleware</span>
+												<div>中間件，處理權限、日誌等</div>
+											</div>
 										</div>
 									</div>
 									<div class="col-6">
@@ -352,7 +543,10 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-up"></i>
 											</div>
-											<div class="">Serializer</div>
+											<div class="">
+												<span class="badge text-bg-primary">Serializer</span>
+												<div>格式化回應資料</div>
+											</div>
 										</div>
 									</div>
 								</div>
@@ -372,14 +566,20 @@
 								</div>
 							</div>
 							<div class="col-12">
-								<div class="border py-3">Controller</div>
+								<div class="border py-3">
+									<span class="badge text-bg-primary">Controller</span>
+									<div>處理業務邏輯</div>
+								</div>
 							</div>
 							<div class="col-12">
 								<div class="border border-top-0 py-3 position-relative">
 									<div class="arrow-top">
 										<i class="fa-solid fa-sort fa-xs"></i>
 									</div>
-									<div class="">Repository</div>
+									<div class="">
+										<span class="badge text-bg-primary">Repository</span>
+										<div>處理資料存取</div>
+									</div>
 								</div>
 							</div>
 							<div class="col-12">
@@ -389,13 +589,19 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-sort fa-xs"></i>
 											</div>
-											<div class="">Model</div>
+											<div class="">
+												<span class="badge text-bg-primary">Model</span>
+												<div>資料模型，定義資料結構</div>
+											</div>
 										</div>
 										<div class="border border-top-0 py-3 position-relative">
 											<div class="arrow-top">
 												<i class="fa-solid fa-sort fa-xs"></i>
 											</div>
-											<div class="">Database</div>
+											<div class="">
+												<span class="badge text-bg-secondary">Database</span>
+												<div>資料庫，儲存資料</div>
+											</div>
 										</div>
 									</div>
 
@@ -404,13 +610,262 @@
 											<div class="arrow-top">
 												<i class="fa-solid fa-angle-up"></i>
 											</div>
-											<div class="">Console <br>/<br> Scheduler</div>
+											<div class="">
+												<span class="badge text-bg-success">Console/Scheduler</span>
+												<div>後台任務與排程<br>可進入主機後，使用終端機操作</div>
+											</div>
 										</div>
 									</div>
 								</div>
 							</div>
 						</div>
 
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+	<section class="full-height">
+		<div class="container">
+			<div class="text-center mb-4">
+				<h2 class="mb-4">檔案結構</h2>
+				<div class="tree-container">
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder text-warning"></i> core-framework-proposal.md
+						</summary>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder text-warning"></i> install.sh
+						</summary>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder text-warning"></i> proposal.md
+						</summary>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder text-warning"></i> README.md
+						</summary>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder-open text-primary"></i> estella/
+						</summary>
+						<div class="tree-children">
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> console.sh
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> go.mod
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> main.go
+							</div>
+							<details class="tree-item ml-3">
+								<summary class="tree-summary">
+									<i class="fas fa-folder text-warning"></i> config/
+								</summary>
+								<div class="tree-children">
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> app.yaml
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> app.yaml.example
+									</div>
+								</div>
+							</details>
+							<details class="tree-item ml-3">
+								<summary class="tree-summary">
+									<i class="fas fa-folder text-warning"></i> database/
+								</summary>
+								<div class="tree-children">
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> connect.go
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> seed.go
+									</div>
+								</div>
+							</details>
+							<details class="tree-item ml-3">
+								<summary class="tree-summary">
+									<i class="fas fa-folder text-warning"></i> internal/
+								</summary>
+								<div class="tree-children">
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> app/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> config/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> middleware/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> model/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> params/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> repository/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> resource/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> router/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> serializer/
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-folder text-warning"></i> utility/
+									</div>
+								</div>
+							</details>
+							<!-- 更多子項目 -->
+						</div>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder-open text-primary"></i> estella-introduction/
+						</summary>
+						<div class="tree-children">
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> index.html
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> package.json
+							</div>
+							<details class="tree-item ml-3">
+								<summary class="tree-summary">
+									<i class="fas fa-folder text-warning"></i> src/
+								</summary>
+								<div class="tree-children">
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> App.vue
+									</div>
+									<div class="tree-item ml-4">
+										<i class="fas fa-file text-secondary"></i> main.ts
+									</div>
+								</div>
+							</details>
+						</div>
+					</details>
+					<details class="tree-item">
+						<summary class="tree-summary">
+							<i class="fas fa-folder-open text-primary"></i> ginova/
+						</summary>
+						<div class="tree-children">
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> config.go
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-file text-secondary"></i> http.go
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-folder text-warning"></i> database/
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-folder text-warning"></i> model/
+							</div>
+							<div class="tree-item ml-3">
+								<i class="fas fa-folder text-warning"></i> service/
+							</div>
+							<!-- 更多 -->
+						</div>
+					</details>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="full-height">
+		<div class="container">
+			<div class="text-center mb-4">
+				<h2 class="mb-4">預期</h2>
+				<div>預期加快 <span class="text-primary fs-1">50</span>% 的開發速度</div>
+				<p class="lead text-success">因為將框架與元件都模組化，減少重複開發工作，<br>並且統一開發標準和流程。</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="full-height">
+		<div class="container">
+			<div class="text-center mb-4">
+				<h2 class="mb-4">目標</h2>
+				<div>目標提升 <span class="text-primary fs-1">60</span>% 的專案交付速度</div>
+				<p class="lead text-success">透過標準化的開發流程與模組化架構，<br>加快專案開發與交付的速度。</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="how" class="full-height">
+		<div class="container text-center">
+			<h2 class="mb-4"><span class="text-primary">HOW</span> to develop new features?</h2>
+			<p class="lead mb-4">使用 Estella Framework 開發新功能只需簡單幾步，專注於業務邏輯而非重複開發。</p>
+			<div class="row justify-content-center align-items-center">
+				<div class="col-md-3">
+					<div class="card border-primary mb-3">
+						<div class="card-body">
+							<i class="fas fa-rocket fa-3x mb-3 text-primary"></i>
+							<h5>1. 初始化專案</h5>
+							<p>使用 Estella Framework 模板快速啟動新專案。</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-auto">
+					<i class="fas fa-arrow-right fa-2x text-secondary"></i>
+				</div>
+				<div class="col-md-3">
+					<div class="card border-success mb-3">
+						<div class="card-body">
+							<i class="fas fa-gem fa-3x mb-3 text-success"></i>
+							<h5>2. 使用 Ginova 模組</h5>
+							<p>整合驗證、日誌、儲存等預建元件。</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-auto">
+					<i class="fas fa-arrow-right fa-2x text-secondary"></i>
+				</div>
+				<div class="col-md-3">
+					<div class="card border-info mb-3">
+						<div class="card-body">
+							<i class="fas fa-server fa-3x mb-3 text-info"></i>
+							<h5>3. 整合微服務</h5>
+							<p>輕鬆連接 Auth、Mail、PDF 等外部服務。</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row justify-content-center align-items-center mt-3">
+				<div class="col-md-4">
+					<div class="card border-warning">
+						<div class="card-body">
+							<i class="fas fa-code fa-3x mb-3 text-warning"></i>
+							<h5>4. 開發業務邏輯</h5>
+							<p>確認系統邏輯、製作資料表後，複製 Controller 等檔案，更改參數命名。</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-auto">
+					<i class="fas fa-arrow-right fa-2x text-secondary"></i>
+				</div>
+				<div class="col-md-4">
+					<div class="card border-secondary">
+						<div class="card-body">
+							<i class="fas fa-check-circle fa-3x mb-3 text-secondary"></i>
+							<h5>5. 測試與部署</h5>
+							<p>使用統一標準進行測試，並部署到生產環境。</p>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -427,7 +882,7 @@
 						<div class="card-body">
 							<i class="fas fa-clock fa-3x mb-3 text-primary"></i>
 							<h4>縮短開發時間</h4>
-							<p>透過預建模組和微服務整合，減少重複開發，專案開發時程可縮短30-50%。</p>
+							<p>透過預建模組和微服務整合，減少重複開發，專案開發時程可縮短40-60%。</p>
 						</div>
 					</div>
 				</div>
@@ -575,3 +1030,33 @@
 </div>
 
 </template>
+
+<style scoped>
+.tree-container {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tree-item {
+  margin: 5px 0;
+}
+
+.tree-summary {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.tree-summary:hover {
+  background-color: #f8f9fa;
+}
+
+.tree-children {
+  margin-left: 20px;
+}
+
+.ml-3 { margin-left: 1rem; }
+.ml-4 { margin-left: 1.5rem; }
+</style>
