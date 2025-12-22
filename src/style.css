@@ -66,8 +66,9 @@ button:focus-visible {
   margin-bottom: 3rem;
 }
 .main > section:first-child{
-  margin: 1rem 0;
-  padding-bottom: 1rem ;
+  /* margin: 1rem 0; */
+  /* padding-bottom: 1rem ; */
+  padding: 1rem 0;
 }
 
 .full-height {
@@ -230,4 +231,43 @@ button:focus-visible {
   height: 2px;
   border-top: 2px dashed #ccc;
   transform-origin: left center;
+}
+
+.tree-container {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tree-item {
+  margin: 5px 0;
+}
+
+.tree-summary {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.tree-summary:hover {
+  background-color: #f8f9fa;
+}
+
+.tree-children {
+  margin-left: 20px;
+}
+
+.ml-3 { margin-left: 1rem; }
+.ml-4 { margin-left: 1.5rem; }
+
+.ginova-components {
+  column-count: 4;
+  column-gap: 20px;
+  padding: 0;
+  text-align: left;
+}
+
+.ginova-components li {
+  margin-bottom: 5px;
 }
